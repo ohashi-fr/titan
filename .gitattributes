@@ -1,0 +1,9 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Binary assets
+*.glb binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.ogg binary

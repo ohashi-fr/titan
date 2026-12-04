@@ -1,0 +1,12 @@
+# Godot 4
+.godot/
+/android/
+
+# Exports
+/build/
+*.exe
+*.pck
+
+# OS
+.DS_Store
+Thumbs.db
